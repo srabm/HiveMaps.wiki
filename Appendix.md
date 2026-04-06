@@ -11,5 +11,6 @@
 ### [Usability Testing Google Form](https://docs.google.com/forms/d/e/1FAIpQLSd9tHQt_h8s_Js67s1u0QRLsH2i-QI-q0AsDUvPkDDVm6qkzQ/viewform?usp=header)
 
 ### Task Evaluation Table
-<img width="697" height="828" alt="Screenshot 2026-04-05 at 2 56 51 AM" src="https://github.com/user-attachments/assets/8795c84d-a62b-45e9-a12a-f977a75cc08d" />
+
+<img width="1008" height="660" alt="Screenshot 2026-04-05 at 9 29 42 PM" src="https://github.com/user-attachments/assets/c752eb21-3395-4308-8eb7-2355f87318de" />
 
